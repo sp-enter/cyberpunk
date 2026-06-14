@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS — Cyberpunk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Cursor glow -->
+  <div id="cursor"></div>
+  <div id="cursorTrail"></div>
+
+  <!-- Scanlines overlay -->
+  <div class="scanlines"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo" data-glitch="NEXUS">NEXUS</div>
+      <ul class="nav-links">
+        <li><a href="#hero"    class="nav-link">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-cta">JACK IN</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">// SYSTEM ONLINE v2.0.77</div>
+      <h1 class="glitch" data-text="THE FUTURE">THE FUTURE</h1>
+      <h2 class="glitch glitch--sub" data-text="IS ALREADY HERE">IS ALREADY HERE</h2>
+      <p class="hero-desc">
+        Dive into the neon-soaked grid where technology and humanity blur.<br>
+        The network is waiting. Will you connect?
+      </p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn--primary">ENTER THE GRID</a>
+        <a href="#features" class="btn btn--ghost">VIEW SYSTEMS</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="9847">0</span><span class="stat-label">Nodes Online</span></div>
+        <div class="stat"><span class="stat-num" data-target="312">0</span><span class="stat-label">Active Agents</span></div>
+        <div class="stat"><span class="stat-num" data-target="99">0</span><span class="stat-label">% Uptime</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-tag">// IDENTITY.EXE</div>
+      <h2 class="section-title">WHO <span class="neon-text">ARE</span> WE</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>We are the architects of the digital underground — builders of systems that breathe, networks that think, and interfaces that feel.</p>
+          <p>Born in the static between signals, NEXUS exists where code meets consciousness. We don't predict the future. <strong class="neon-text">We ship it.</strong></p>
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+              <span class="t-title">nexus@grid:~</span>
+            </div>
+            <div class="terminal-body">
+              <div class="t-line"><span class="t-prompt">$</span> status --all</div>
+              <div class="t-line t-output"><span class="t-green">✔</span> Neural link ... CONNECTED</div>
+              <div class="t-line t-output"><span class="t-green">✔</span> Grid access ... GRANTED</div>
+              <div class="t-line t-output"><span class="t-cyan">→</span> Awaiting input<span class="blink">_</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="hexgrid">
+            <div class="hex hex--active">AI</div>
+            <div class="hex">NET</div>
+            <div class="hex hex--active">SEC</div>
+            <div class="hex">DATA</div>
+            <div class="hex hex--active">SYS</div>
+            <div class="hex">CODE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="section-inner">
+      <div class="section-tag">// CAPABILITIES.DAT</div>
+      <h2 class="section-title">CORE <span class="neon-text">SYSTEMS</span></h2>
+      <div class="features-grid">
+        <div class="feature-card" data-index="0">
+          <div class="feature-icon">◈</div>
+          <h3>Neural Interface</h3>
+          <p>Direct mind-to-machine connection. Latency so low it feels like thought.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="92"></div></div>
+          <span class="feature-level">LVL 92</span>
+        </div>
+        <div class="feature-card" data-index="1">
+          <div class="feature-icon">⬡</div>
+          <h3>Grid Security</h3>
+          <p>256-layer encryption wrapping every packet. Nothing gets in. Nothing leaks out.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="87"></div></div>
+          <span class="feature-level">LVL 87</span>
+        </div>
+        <div class="feature-card" data-index="2">
+          <div class="feature-icon">◉</div>
+          <h3>Data Synthesis</h3>
+          <p>Real-time intelligence aggregated from ten thousand nodes simultaneously.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="95"></div></div>
+          <span class="feature-level">LVL 95</span>
+        </div>
+        <div class="feature-card" data-index="3">
+          <div class="feature-icon">⟁</div>
+          <h3>Ghost Protocol</h3>
+          <p>Zero-trace operations. Your signature disappears before you arrive.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="78"></div></div>
+          <span class="feature-level">LVL 78</span>
+        </div>
+        <div class="feature-card" data-index="4">
+          <div class="feature-icon">⌬</div>
+          <h3>Uplink Engine</h3>
+          <p>Distributed compute across a mesh of 10,000 edge devices worldwide.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="88"></div></div>
+          <span class="feature-level">LVL 88</span>
+        </div>
+        <div class="feature-card" data-index="5">
+          <div class="feature-icon">⎊</div>
+          <h3>Chrome Shell</h3>
+          <p>Adaptive UI that rewrites itself based on your neural preference profile.</p>
+          <div class="feature-bar"><div class="feature-fill" data-width="81"></div></div>
+          <span class="feature-level">LVL 81</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner contact-inner">
+      <div class="section-tag">// UPLINK.INIT</div>
+      <h2 class="section-title">MAKE <span class="neon-text">CONTACT</span></h2>
+      <p class="contact-sub">Send a transmission. We'll respond within 24 cycles.</p>
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>HANDLE</label>
+            <input type="text" placeholder="your_username" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label>SIGNAL</label>
+            <input type="email" placeholder="you@grid.net" autocomplete="off" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>TRANSMISSION</label>
+          <textarea rows="5" placeholder="Enter your message..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">TRANSMIT MESSAGE</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <span class="success-icon">✔</span>
+        TRANSMISSION RECEIVED. STAND BY.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo" data-glitch="NEXUS">NEXUS</div>
+      <p class="footer-copy">© 2077 NEXUS CORP. ALL RIGHTS RESERVED. <span class="neon-text">STAY WIRED.</span></p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Grid Status</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
